@@ -1,0 +1,16 @@
+{
+  "name": "VOID",
+  "migrations": [
+    [
+      "items",
+      "events",
+      "uniqueTask",
+      "notes",
+      "v1"
+    ],
+    [
+      "byDay",
+      "v2"
+    ]
+  ]
+}

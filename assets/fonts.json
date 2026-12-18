@@ -1,0 +1,26 @@
+[
+  [
+    "JetBrains Mono",
+    ""
+  ],
+  [
+    "Iosevka",
+    ""
+  ],
+  [
+    "Fira Code",
+    "https://raw.githubusercontent.com/google/fonts/main/ofl/firacode/FiraCode%5Bwght%5D.ttf"
+  ],
+  [
+    "IBM Plex Mono",
+    "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/IBMPlexMono-Regular.ttf"
+  ],
+  [
+    "Cascadia Code",
+    "https://raw.githubusercontent.com/google/fonts/main/ofl/cascadiacode/CascadiaCode%5Bwght%5D.ttf"
+  ],
+  [
+    "Unifont",
+    "https://unifoundry.com/pub/unifont/unifont-16.0.04/font-builds/unifont-16.0.04.otf"
+  ]
+]

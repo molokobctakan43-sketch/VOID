@@ -1,0 +1,25 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; font-src data: blob:; base-uri 'none'; form-action 'none'">
+<title>VOID</title><style>/*STYLE*/</style></head>
+<body><main>
+<header><div class="brand"><svg width="29" height="29" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="16" cy="16" r="11"/><ellipse cx="16" cy="16" rx="16" ry="5" transform="rotate(-40 16 16)"/></svg><b id="logo"></b></div><span class="space">~/личное</span><span class="spacer"></span><time id="clock"></time><button id="customize" title="Размер и фото" aria-label="Виджеты"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="1" width="6" height="10" rx="1.5"/><rect x="11" y="1" width="6" height="5" rx="1.5"/><rect x="11" y="10" width="6" height="7" rx="1.5"/><path d="M1 15h6"/></svg>Виджеты</button><button id="archive" title="Архив" aria-label="Архив"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v11h14V9M9 13h6"/></svg></button><button id="settings" title="Настройки" aria-label="Настройки"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M3 7h4m6 0h8M3 17h9m6 0h3"/><circle cx="10" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></svg></button></header>
+<div class="heading"><h1>Сегодня</h1><span id="date"></span></div>
+<nav id="quick"><button id="typeBtn">Аа Шрифт</button><button id="arrange">⠿ Раскладка</button><button id="orbitBtn">✦ Эффекты</button><button id="healthBtn">♡ Здоровье</button></nav><div id="editBar" hidden></div><div class="grid">
+<section class="next"><div class="label"><i></i> СЛЕДУЮЩИЙ ШАГ</div><div id="next"></div></section>
+<section class="profile"><canvas width="280" height="260" aria-hidden="true"></canvas><div class="stats"><div class="label">ДОСЬЕ</div><div id="level"></div><div class="track"><div id="bar"></div></div><button id="xp"></button></div></section>
+<section class="photo" hidden aria-label="Моя фотография"><button id="editPhoto" aria-label="Изменить фото">✎</button></section>
+<section class="habit"><div class="row"><h2>Привычки</h2><small id="habitCount"></small><button class="add" id="addHabit" aria-label="Добавить привычку">＋</button></div><div id="habits"></div></section>
+<section class="task"><div class="row"><h2>Задачи</h2><small id="taskCount"></small><button class="add" id="addTask" aria-label="Добавить задачу">＋</button></div><div id="tasks"></div></section>
+<section class="calendar"><div class="row"><h2 id="month"></h2><button id="prev" aria-label="Предыдущий месяц">‹</button><button id="following" aria-label="Следующий месяц">›</button></div>
+<div id="days"></div><div class="row legend"><span><i></i> Дела</span><span>▰ Дневник</span><button id="today">Сегодня</button></div><div id="history"></div></section>
+<section class="journal"><div class="row"><h2>Дневник</h2><button id="search" aria-label="Поиск записей" title="Поиск записей"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15 L22 22"/></svg></button></div>
+<div class="row"><span id="selected"></span><select id="mood" aria-label="Настроение"><option value="">Настроение</option><option>Отлично</option><option>Хорошо</option><option>Спокойно</option><option>Тревожно</option><option>Тяжело</option></select></div>
+<textarea id="body" rows="8" aria-label="Запись дня" placeholder="Что хочется запомнить об этом дне?" spellcheck="false" autocomplete="off"></textarea>
+<div class="row"><small id="status" role="status"></small><button id="erase">Удалить</button></div></section>
+<section class="well" hidden><div class="row"><h2>Здоровье</h2><button id="wellOpen">↗</button></div><div id="wellStats"></div></section>
+<section class="scene" hidden><canvas id="stage"></canvas><button id="sceneEdit" aria-label="Настроить объект">✦</button></section>
+</div></main>
+<dialog id="modal"><div class="row"><h2 id="caption"></h2><button id="close" aria-label="Закрыть">×</button></div><div id="content"></div></dialog>
+<div id="error" role="alert" hidden></div>
+<script>const config=/*CONFIG*/;</script><script>/*CORE*/</script><script>/*WIDGETS*/</script><script>/*STUDIO*/</script><script>/*APP*/</script></body></html>
